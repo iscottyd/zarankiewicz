@@ -2,7 +2,7 @@
 
 Aaron Dunbar, with ChatGPT assistance. Archived checkpoint: November 20, 2026.
 
-Here (z(m,n;3,3)) is the maximum number of ones in an (m	imes n) binary matrix with no all-one (3	imes3) submatrix.
+Here `z(m,n;3,3)` is the maximum number of ones in an `m×n` binary matrix with no all-one `3×3` submatrix.
 
 - [Start here: reviewed chain (PDF)](Zarankiewicz_Chain_Review_20261120.pdf)
 - [Proof-chain narrative](CHAIN.md)
