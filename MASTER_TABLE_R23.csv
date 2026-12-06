@@ -1,0 +1,282 @@
+m,n,lower,upper,gap,current_grade,status,tail_sample,upper_method,proof_ids,upper_predecessor,witness_in_release
+8,8,42,42,0,P,Exact: published premise and checked construction,False,seed,TAN2022_TABLE3,,True
+8,9,45,45,0,P,Exact: published premise and checked construction,False,seed,TAN2022_TABLE3,,True
+8,10,50,50,0,P,Exact: published premise and checked construction,False,seed,TAN2022_TABLE3,,True
+8,11,53,53,0,P,Exact: published premise and checked construction,False,seed,TAN2022_TABLE3,,True
+8,12,57,57,0,P,Exact: published premise and checked construction,False,seed,TAN2022_TABLE3,,True
+8,13,60,60,0,P,Exact: published premise and checked construction,False,seed,TAN2022_TABLE3,,True
+8,14,64,64,0,P,Exact: published premise and checked construction,False,seed,TAN2022_TABLE3,,True
+8,15,67,67,0,P,Exact: published premise and checked construction,False,seed,TAN2022_TABLE3,,True
+8,16,70,70,0,P,Exact: published premise and checked construction,False,seed,TAN2022_TABLE3,,True
+8,17,74,74,0,P,Exact: published premise and checked construction,False,seed,TAN2022_TABLE3,,True
+8,18,77,77,0,P,Exact: published premise and checked construction,False,seed,TAN2022_TABLE3,,True
+8,19,81,81,0,P,Exact: published premise and checked construction,False,seed,TAN2022_TABLE3,,True
+8,20,84,84,0,P,Exact: published premise and checked construction,False,seed,TAN2022_TABLE3,,True
+8,21,87,87,0,P,Exact: published premise and checked construction,False,seed,TAN2022_TABLE3,,True
+8,22,90,90,0,P,Exact: published premise and checked construction,False,seed,TAN2022_TABLE3,,True
+8,23,94,94,0,P,Exact: published premise and checked construction,False,seed,TAN2022_TABLE3,,True
+8,24,97,97,0,E,Exact: elementary proof,False,eight_row_two_pentad_leave_parity,,,True
+8,25,100,100,0,E,Exact: elementary proof,False,eight_row_leave_weight_certificate,,,True
+8,26,104,104,0,E,Exact: elementary proof,False,eight_row_one_pentad_leave_parity,,,True
+8,27,108,108,0,E,Exact: elementary proof,False,triple_count,,,True
+8,28,112,112,0,F,Exact infinite-family sample,True,triple_count,,,True
+8,29,114,114,0,F,Exact infinite-family sample,True,triple_count,,,False
+8,30,117,117,0,F,Exact infinite-family sample,True,triple_count,,,False
+8,31,120,120,0,F,Exact infinite-family sample,True,triple_count,,,False
+8,32,122,122,0,F,Exact infinite-family sample,True,triple_count,,,False
+8,33,125,125,0,F,Exact infinite-family sample,True,triple_count,,,False
+8,34,128,128,0,F,Exact infinite-family sample,True,triple_count,,,False
+8,35,130,130,0,F,Exact infinite-family sample,True,triple_count,,,False
+8,36,133,133,0,F,Exact infinite-family sample,True,triple_count,,,False
+8,37,136,136,0,F,Exact infinite-family sample,True,triple_count,,,False
+8,38,138,138,0,F,Exact infinite-family sample,True,triple_count,,,False
+8,39,141,141,0,F,Exact infinite-family sample,True,triple_count,,,False
+8,40,144,144,0,F,Exact infinite-family sample,True,triple_count,,,False
+8,41,146,146,0,F,Exact infinite-family sample,True,triple_count,,,False
+8,42,149,149,0,F,Exact infinite-family sample,True,triple_count,,,False
+8,43,152,152,0,F,Exact infinite-family sample,True,triple_count,,,False
+8,44,154,154,0,F,Exact infinite-family sample,True,triple_count,,,False
+8,45,157,157,0,F,Exact infinite-family sample,True,triple_count,,,False
+8,46,160,160,0,F,Exact infinite-family sample,True,triple_count,,,False
+8,47,162,162,0,F,Exact infinite-family sample,True,triple_count,,,False
+8,48,165,165,0,F,Exact infinite-family sample,True,triple_count,,,False
+8,49,168,168,0,F,Exact infinite-family sample,True,triple_count,,,False
+8,50,170,170,0,F,Exact infinite-family sample,True,triple_count,,,False
+8,51,173,173,0,F,Exact infinite-family sample,True,triple_count,,,False
+8,52,176,176,0,F,Exact infinite-family sample,True,triple_count,,,False
+8,53,178,178,0,F,Exact infinite-family sample,True,triple_count,,,False
+8,54,181,181,0,F,Exact infinite-family sample,True,triple_count,,,False
+8,55,184,184,0,F,Exact infinite-family sample,True,triple_count,,,False
+8,56,186,186,0,F,Exact infinite-family sample,True,triple_count,,,False
+8,57,189,189,0,F,Exact infinite-family sample,True,triple_count,,,False
+8,58,192,192,0,F,Exact infinite-family sample,True,triple_count,,,False
+8,59,194,194,0,F,Exact infinite-family sample,True,triple_count,,,False
+8,60,197,197,0,F,Exact infinite-family sample,True,triple_count,,,False
+8,61,200,200,0,F,Exact infinite-family sample,True,triple_count,,,False
+8,62,202,202,0,F,Exact infinite-family sample,True,triple_count,,,False
+8,63,205,205,0,F,Exact infinite-family sample,True,triple_count,,,False
+8,64,208,208,0,F,Exact infinite-family sample,True,triple_count,,,False
+8,65,210,210,0,F,Exact infinite-family sample,True,triple_count,,,False
+8,66,213,213,0,F,Exact infinite-family sample,True,triple_count,,,False
+8,67,216,216,0,F,Exact infinite-family sample,True,triple_count,,,False
+8,68,218,218,0,F,Exact infinite-family sample,True,triple_count,,,False
+8,69,221,221,0,F,Exact infinite-family sample,True,triple_count,,,False
+8,70,224,224,0,F,Exact infinite-family sample,True,triple_count,,,False
+8,71,226,226,0,F,Exact infinite-family sample,True,triple_count,,,False
+8,72,229,229,0,F,Exact infinite-family sample,True,triple_count,,,False
+8,73,232,232,0,F,Exact infinite-family sample,True,triple_count,,,False
+8,74,234,234,0,F,Exact infinite-family sample,True,triple_count,,,False
+8,75,237,237,0,F,Exact infinite-family sample,True,triple_count,,,False
+8,76,240,240,0,F,Exact infinite-family sample,True,triple_count,,,False
+8,77,242,242,0,F,Exact infinite-family sample,True,triple_count,,,False
+8,78,245,245,0,F,Exact infinite-family sample,True,triple_count,,,False
+8,79,248,248,0,F,Exact infinite-family sample,True,triple_count,,,False
+8,80,250,250,0,F,Exact infinite-family sample,True,triple_count,,,False
+9,9,49,49,0,P,Exact: published premise and checked construction,False,seed,TAN2022_TABLE3,,True
+9,10,54,54,0,P,Exact: published premise and checked construction,False,seed,TAN2022_TABLE3,,True
+9,11,59,59,0,P,Exact: published premise and checked construction,False,seed,TAN2022_TABLE3,,True
+9,12,64,64,0,E,Exact: elementary proof,False,triple_count,,,True
+9,13,67,67,0,P,Exact: published premise and checked construction,False,seed,TAN2022_TABLE3,,True
+9,14,70,70,0,P,Exact: published premise and checked construction,False,seed,TAN2022_TABLE3,,True
+9,15,73,73,0,P,Exact: published premise and checked construction,False,seed,TAN2022_TABLE3,,True
+9,16,77,77,0,P,Exact: published premise and checked construction,False,seed,TAN2022_TABLE3,,True
+9,17,81,81,0,P,Exact: published premise and checked construction,False,seed,TAN2022_TABLE3,,True
+9,18,85,85,0,P,Exact: published premise and checked construction,False,seed,TAN2022_TABLE3,,True
+9,19,89,89,0,P,Exact: published premise and checked construction,False,seed,TAN2022_TABLE3,,True
+9,20,93,93,0,E,Exact: elementary proof,False,rounded_point_links_9,,,True
+9,21,96,96,0,P,Exact: published premise and checked construction,False,seed,TAN2022_TABLE3,,True
+9,22,100,100,0,E,Exact: elementary proof,False,rounded_point_links_9,,,True
+9,23,103,103,0,E,Exact: elementary proof,False,rounded_point_links_9,,,True
+9,24,106,106,0,V,Exact: complete finite proof and checked construction,False,seed,NINE24_LINK_CERTIFICATE,,True
+9,25,109,109,0,V,Exact: complete finite proof and checked construction,False,seed,NINE24_LINK_CERTIFICATE; NINE25_ANCHOR_CERTIFICATE,,True
+9,26,112,112,0,V,Exact: complete finite proof and checked construction,False,seed,NINE24_LINK_CERTIFICATE; NINE25_ANCHOR_CERTIFICATE; NINE26_PROFILE_CERTIFICATE,,True
+9,27,116,116,0,V,Exact: complete finite proof and checked construction,False,column_deletion,NINE24_LINK_CERTIFICATE; NINE25_ANCHOR_CERTIFICATE; NINE26_PROFILE_CERTIFICATE,9x26,True
+9,28,120,120,0,E,Exact: elementary proof,False,rounded_point_links_9,,,True
+9,29,123,123,0,E,Exact: elementary proof,False,rounded_point_links_9,,,True
+9,30,127,127,0,E,Exact: elementary proof,False,rounded_point_links_9,,,True
+9,31,130,130,0,E,Exact: elementary proof,False,rounded_point_links_9,,,True
+9,32,133,133,0,E,Exact: elementary proof,False,rounded_point_links_9,,,True
+9,33,136,136,0,V,Exact: complete finite proof and checked construction,False,seed,NINE33_CUBIC_CERTIFICATE,,True
+9,34,140,140,0,E,Exact: elementary proof,False,rounded_point_links_9,,,True
+9,35,143,143,0,E,Exact: elementary proof,False,rounded_point_links_9,,,True
+9,36,147,147,0,E,Exact: elementary proof,False,rounded_point_links_9,,,True
+9,37,150,150,0,E,Exact: elementary proof,False,rounded_point_links_9,,,True
+9,38,153,153,0,E,Exact: elementary proof,False,rounded_point_links_9,,,True
+9,39,156,156,0,E,Exact: elementary proof,False,rounded_point_links_9_leave_parity,,,True
+9,40,160,160,0,E,Exact: elementary proof,False,rounded_point_links_9,,,True
+9,41,163,163,0,E,Exact: elementary proof,False,rounded_point_links_9,,,True
+9,42,166,166,0,E,Exact: elementary proof,False,rounded_point_links_9,,,True
+9,43,169,169,0,E,Exact: elementary proof,False,rounded_point_links_9,,,True
+9,44,172,172,0,E,Exact: elementary proof,False,rounded_point_links_9,,,True
+9,45,175,175,0,E,Exact: elementary proof,False,rounded_point_links_9,,,True
+9,46,178,178,0,F,Exact infinite-family sample,True,triple_count,,,True
+9,47,181,181,0,F,Exact infinite-family sample,True,triple_count,,,True
+9,48,184,184,0,F,Exact infinite-family sample,True,triple_count,,,False
+9,49,186,186,0,F,Exact infinite-family sample,True,triple_count,,,False
+9,50,189,189,0,F,Exact infinite-family sample,True,triple_count,,,False
+9,51,192,192,0,F,Exact infinite-family sample,True,triple_count,,,False
+9,52,194,194,0,F,Exact infinite-family sample,True,triple_count,,,False
+9,53,197,197,0,F,Exact infinite-family sample,True,triple_count,,,False
+9,54,200,200,0,F,Exact infinite-family sample,True,triple_count,,,False
+9,55,202,202,0,F,Exact infinite-family sample,True,triple_count,,,False
+9,56,205,205,0,F,Exact infinite-family sample,True,triple_count,,,False
+9,57,208,208,0,F,Exact infinite-family sample,True,triple_count,,,False
+9,58,210,210,0,F,Exact infinite-family sample,True,triple_count,,,False
+9,59,213,213,0,F,Exact infinite-family sample,True,triple_count,,,False
+9,60,216,216,0,F,Exact infinite-family sample,True,triple_count,,,False
+9,61,218,218,0,F,Exact infinite-family sample,True,triple_count,,,False
+9,62,221,221,0,F,Exact infinite-family sample,True,triple_count,,,False
+9,63,224,224,0,F,Exact infinite-family sample,True,triple_count,,,False
+9,64,226,226,0,F,Exact infinite-family sample,True,triple_count,,,False
+9,65,229,229,0,F,Exact infinite-family sample,True,triple_count,,,False
+9,66,232,232,0,F,Exact infinite-family sample,True,triple_count,,,False
+9,67,234,234,0,F,Exact infinite-family sample,True,triple_count,,,False
+9,68,237,237,0,F,Exact infinite-family sample,True,triple_count,,,False
+9,69,240,240,0,F,Exact infinite-family sample,True,triple_count,,,False
+9,70,242,242,0,F,Exact infinite-family sample,True,triple_count,,,False
+9,71,245,245,0,F,Exact infinite-family sample,True,triple_count,,,False
+9,72,248,248,0,F,Exact infinite-family sample,True,triple_count,,,False
+9,73,250,250,0,F,Exact infinite-family sample,True,triple_count,,,False
+9,74,253,253,0,F,Exact infinite-family sample,True,triple_count,,,False
+9,75,256,256,0,F,Exact infinite-family sample,True,triple_count,,,False
+9,76,258,258,0,F,Exact infinite-family sample,True,triple_count,,,False
+9,77,261,261,0,F,Exact infinite-family sample,True,triple_count,,,False
+9,78,264,264,0,F,Exact infinite-family sample,True,triple_count,,,False
+9,79,266,266,0,F,Exact infinite-family sample,True,triple_count,,,False
+9,80,269,269,0,F,Exact infinite-family sample,True,triple_count,,,False
+10,10,60,60,0,P,Exact: published premise and checked construction,False,seed,TAN2022_TABLE3,,True
+10,11,64,64,0,P,Exact: published premise and checked construction,False,seed,TAN2022_TABLE3,,True
+10,12,68,68,0,P,Exact: published premise and checked construction,False,seed,TAN2022_TABLE3,,True
+10,13,73,73,0,P,Exact: published premise and checked construction,False,seed,TAN2022_TABLE3,,True
+10,14,77,77,0,P,Exact: published premise and checked construction,False,seed,TAN2022_TABLE3,,True
+10,15,81,81,0,P,Exact: published premise and checked construction,False,seed,TAN2022_TABLE3,,True
+10,16,85,85,0,P,Exact: published premise and checked construction,False,seed,TAN2022_TABLE3,,True
+10,17,90,90,0,P,Exact: published premise and checked construction,False,seed,TAN2022_TABLE3,,True
+10,18,94,94,0,P,Exact: published premise and checked construction,False,seed,TAN2022_TABLE3,,True
+10,19,98,98,0,P,Exact: published premise and checked construction,False,seed,TAN2022_TABLE3,,True
+10,20,102,102,0,P,Exact: published premise and checked construction,False,seed,TAN2022_TABLE3,,True
+10,21,106,106,0,P,Exact: published premise and checked construction,False,seed,DFIELD_EIGHT_VALUES,,True
+10,22,110,110,0,P,Exact: published premise and checked construction,False,seed,DFIELD_EIGHT_VALUES,,True
+10,23,112,112,0,P,Exact: published premise and checked construction,False,seed,DFIELD_EIGHT_VALUES,,True
+10,24,116,116,0,P,Exact: published premise and checked construction,False,column_deletion,DFIELD_EIGHT_VALUES,10x23,True
+10,25,119,119,0,C,Exact: R7 complete upper proof and checked construction,False,seed,DFIELD_EIGHT_VALUES; NINE24_LINK_CERTIFICATE; NINE25_ANCHOR_CERTIFICATE; R7_TEN25_UPPER119,,True
+10,26,123,123,0,V,Exact: R7 complete upper proof and checked construction,False,column_deletion,DFIELD_EIGHT_VALUES; NINE24_LINK_CERTIFICATE; NINE25_ANCHOR_CERTIFICATE; R7_TEN25_UPPER119,10x25,True
+10,27,126,126,0,C,Exact: R11 complete upper proof and checked construction,False,seed,R11_TEN27_EXACT126,,True
+10,28,130,130,0,C,Exact: R7 complete upper proof and checked construction,False,seed,DFIELD_EIGHT_VALUES; NINE24_LINK_CERTIFICATE; NINE25_ANCHOR_CERTIFICATE; R7_TEN25_UPPER119; R7_TEN28_UPPER130,,True
+10,29,133,133,0,C,Exact: R11 complete upper proof and checked construction,False,seed,R11_TEN29_EXACT133,,True
+10,30,137,137,0,C,Exact: R10 complete upper proof and checked construction,False,seed,R10_TEN30_EXACT137,,True
+10,31,141,141,0,C,Exact: R9 complete upper proof and checked construction,False,seed,R9_TEN31_UPPER141,,True
+10,32,145,145,0,V,Exact: checked witness and two explicit integer price formulas,False,four_face_leave_completion_to_excluded_150,,,False
+10,33,148,148,0,C,Exact: R9 complete upper proof and checked construction,False,seed,R9_TEN33_UPPER148,,True
+10,34,152,152,0,V,Exact: explicit integer proof and checked construction,False,elementary,TEN_ROW_20261120,,True
+10,35,156,156,0,E,Exact: elementary proof,False,triple_count,,,True
+10,36,160,160,0,E,Exact: elementary proof,False,triple_count,,,True
+10,37,162,162,0,V,Exact: explicit integer proof and checked construction,False,elementary,TEN_ROW_20261120,,True
+10,38,165,165,0,C,Exact: R12 complete upper proof and checked construction,False,seed,R12_TEN38_EXACT165,,True
+10,39,168,168,0,C,Exact: R17 complete endpoint exclusion and freshly verified 168-one construction,False,complete_eight_leave_exclusion,R17_TEN39_EXACT168,,True
+10,40,172,172,0,V,Exact: explicit integer proof and checked construction,False,elementary,TEN_ROW_20261120,,False
+10,41,175,175,0,V,Exact: R5 upper proof and fresh literal construction,False,four_face_leave_completion_to_excluded_180,R5_TWELVE_PENTAD_ENDPOINT,,True
+10,42,178,179,1,O,Open project interval; R5 upper-bound improvement,False,complete_parity_core_census_and_integer_duals,R4_ALL_EVEN_TWELVE; R4_ALL_ODD_TWELVE; R4_INCIDENCE_NINE_TWELVE; R4_MIXED_EIGHT_TWELVE; R5_EIGHT_ODD_TWELVE; R5_MIXED_TWELVE_CENSUS,,True
+10,43,182,182,0,V,Exact: checked witness and verified proof or deletion consequence,False,slack_and_leave_congruence,,,False
+10,44,185,185,0,V,"Exact: checked witness, exhaustive independent census replay, and exact integer duals",False,four_face_leave_completion_to_excluded_190,,,False
+10,45,189,189,0,V,"Exact: checked witness, exhaustive independent census replay, and exact integer duals",False,complete_anchored_core_census_and_integer_duals,,,False
+10,46,192,192,0,V,Exact: explicit integer proof and checked construction,False,elementary,TEN_ROW_20261120,,False
+10,47,196,196,0,V,Exact: explicit integer proof and checked construction,False,elementary,TEN_ROW_20261120,,False
+10,48,200,200,0,V,Exact: explicit integer proof and checked construction,False,elementary,TEN_ROW_20261120,,False
+10,49,202,202,0,V,Exact: explicit integer proof and checked construction,False,elementary,TEN_ROW_20261120,,False
+10,50,205,205,0,V,Exact: explicit integer proof and checked construction,False,finite_integer_certificate,TEN_ROW_20261120,,False
+10,51,209,209,0,V,Exact: explicit integer upper proof and new independently checked construction,False,finite_integer_certificate,TEN_ROW_20261120,,False
+10,52,212,212,0,V,Exact: explicit integer proof and checked construction,False,elementary,TEN_ROW_20261120,,False
+10,53,216,216,0,V,Exact: explicit integer proof and checked construction,False,elementary,TEN_ROW_20261120,,False
+10,54,220,220,0,V,Exact: explicit integer proof and checked construction,False,elementary,TEN_ROW_20261120,,False
+10,55,222,222,0,V,Exact: explicit integer proof and checked construction,False,elementary,TEN_ROW_20261120,,False
+10,56,226,226,0,V,Exact: explicit integer proof and checked construction,False,elementary,TEN_ROW_20261120,,False
+10,57,230,230,0,E,Exact: elementary proof,False,triple_count,,,True
+10,58,232,232,0,V,Exact: explicit integer proof and checked construction,False,elementary,TEN_ROW_20261120,,True
+10,59,236,236,0,E,Exact: elementary proof,False,triple_count,,,True
+10,60,240,240,0,F,Exact infinite-family sample,True,triple_count,,,True
+10,61,242,242,0,F,Exact infinite-family sample,True,triple_count,,,False
+10,62,245,245,0,F,Exact infinite-family sample,True,triple_count,,,False
+10,63,248,248,0,F,Exact infinite-family sample,True,triple_count,,,False
+10,64,250,250,0,F,Exact infinite-family sample,True,triple_count,,,False
+10,65,253,253,0,F,Exact infinite-family sample,True,triple_count,,,False
+10,66,256,256,0,F,Exact infinite-family sample,True,triple_count,,,False
+10,67,258,258,0,F,Exact infinite-family sample,True,triple_count,,,False
+10,68,261,261,0,F,Exact infinite-family sample,True,triple_count,,,False
+10,69,264,264,0,F,Exact infinite-family sample,True,triple_count,,,False
+10,70,266,266,0,F,Exact infinite-family sample,True,triple_count,,,False
+10,71,269,269,0,F,Exact infinite-family sample,True,triple_count,,,False
+10,72,272,272,0,F,Exact infinite-family sample,True,triple_count,,,False
+10,73,274,274,0,F,Exact infinite-family sample,True,triple_count,,,False
+10,74,277,277,0,F,Exact infinite-family sample,True,triple_count,,,False
+10,75,280,280,0,F,Exact infinite-family sample,True,triple_count,,,False
+10,76,282,282,0,F,Exact infinite-family sample,True,triple_count,,,False
+10,77,285,285,0,F,Exact infinite-family sample,True,triple_count,,,False
+10,78,288,288,0,F,Exact infinite-family sample,True,triple_count,,,False
+10,79,290,290,0,F,Exact infinite-family sample,True,triple_count,,,False
+10,80,293,293,0,F,Exact infinite-family sample,True,triple_count,,,False
+11,17,96,96,0,P,Exact: published premise and checked construction,False,seed,COLLINS2016_TABLE4,,True
+11,18,101,101,0,P,Exact: published premise and checked construction,False,seed,COLLINS2016_TABLE4,,True
+11,19,106,106,0,P,Exact: published premise and checked construction,False,seed,DFIELD_EIGHT_VALUES,,True
+11,20,111,111,0,P,Exact: published premise and checked construction,False,seed,DFIELD_EIGHT_VALUES,,True
+11,21,116,116,0,P,Exact: published premise and checked construction,False,seed,BHAN2026,,True
+11,22,121,121,0,E,Exact: elementary proof,False,triple_count,,,True
+11,23,123,123,0,P,Exact: published premise and checked construction,False,seed,DFIELD_EIGHT_VALUES,,True
+11,24,127,127,0,P,Exact: published premise and checked construction,False,row_deletion,DFIELD_EIGHT_VALUES,10x24,True
+11,25,130,130,0,V,Exact: R7 complete upper proof and checked construction,False,row_deletion,DFIELD_EIGHT_VALUES; NINE24_LINK_CERTIFICATE; NINE25_ANCHOR_CERTIFICATE; R7_TEN25_UPPER119,10x25,True
+11,26,133,134,1,O,Open interval: R18 complete135-one exclusion; independently checked133-one lower construction,False,complete135_exclusion,R18_ELEVEN26_UPPER134,,True
+11,27,137,137,0,C,Exact: R15 complete51-profile proof and fresh137-one witness,False,complete_51_profile_exclusion,R15_ELEVEN27_EXACT137,,True
+11,28,141,141,0,C,Exact: R16 complete two-profile exclusion and fresh 141-one construction,False,complete_two_profile_exclusion,R16_ELEVEN28_EXACT141,,True
+12,17,103,103,0,P,Exact: published premise and checked construction,False,seed,COLLINS2016_TABLE4,,True
+12,18,108,108,0,D,Exact: published uniqueness and deletion,False,seed,PRIME_COLUMN_LEMMA,,True
+12,19,114,114,0,D,Exact: published uniqueness and deletion,False,column_deletion,PRIME_COLUMN_LEMMA,12x18,True
+12,20,120,120,0,D,Exact: published uniqueness and deletion,False,column_deletion,PRIME_COLUMN_LEMMA,12x19,True
+12,21,126,126,0,P,Exact: published premise and checked construction,False,row_deletion,BHAN2026,11x21,True
+12,22,132,132,0,E,Exact: elementary proof,False,triple_count,,,True
+12,23,134,134,0,P,Exact: published premise and checked construction,False,seed,DFIELD_EIGHT_VALUES,,True
+12,24,138,138,0,P,Exact: published premise and checked construction,False,row_deletion,DFIELD_EIGHT_VALUES,11x24,True
+12,25,141,141,0,V,Exact: R7 complete upper proof and checked construction,False,row_deletion,DFIELD_EIGHT_VALUES; NINE24_LINK_CERTIFICATE; NINE25_ANCHOR_CERTIFICATE; R7_TEN25_UPPER119,11x25,True
+12,26,144,146,2,O,Open interval: R7 improved upper proof,False,column_deletion,DFIELD_EIGHT_VALUES; NINE24_LINK_CERTIFICATE; NINE25_ANCHOR_CERTIFICATE; R7_TEN25_UPPER119,12x25,True
+12,27,148,149,1,C,Open interval: R15 certified upper-bound propagation,False,row_averaging,R15_ELEVEN27_EXACT137,11x27,True
+12,28,152,153,1,C,Open interval: R16 certified upper-bound propagation,False,row_averaging,R16_ELEVEN28_EXACT141,11x28,True
+13,17,110,110,0,P,Exact: published premise and checked construction,False,seed,COLLINS2016_TABLE4,,True
+13,18,116,116,0,P,Exact: published premise and checked construction,False,seed,COLLINS2016_TABLE4,,True
+13,19,120,120,0,C,Exact: internal proof chain,False,seed,EXACT120_20261118,,True
+13,20,125,125,0,V,Exact: checked witness and verified proof or deletion consequence,False,finite_integer_certificates_and_complete_binary_trees,EXACT120_20261118; COLLINS_2016_UNIQUE_12x17_103,,True
+13,21,131,131,0,V,Exact: checked witness and verified proof or deletion consequence,False,submatrix_averaging,R2_EXACT13x20; EXACT120_20261118; COLLINS_2016_UNIQUE_12x17_103,13x20,True
+13,22,137,137,0,P,Exact: published premise and checked construction,False,seed,AFRASYAB2026,,True
+13,23,140,143,3,O,Open project interval,False,column_deletion,AFRASYAB2026,13x22,True
+13,24,145,149,4,O,Open project interval,False,row_deletion,DFIELD_EIGHT_VALUES,12x24,True
+13,25,148,152,4,O,Open interval: R7 improved upper proof,False,row_deletion,DFIELD_EIGHT_VALUES; NINE24_LINK_CERTIFICATE; NINE25_ANCHOR_CERTIFICATE; R7_TEN25_UPPER119,12x25,True
+13,26,152,158,6,O,Open project interval; R5 upper-bound improvement,False,integer_rounded_link_supporting_line,,,True
+13,27,156,161,5,C,Open interval: R15 certified upper-bound propagation,False,row_averaging,R15_ELEVEN27_EXACT137,12x27,True
+13,28,160,165,5,C,Open interval: R16 certified upper-bound propagation,False,row_averaging,R16_ELEVEN28_EXACT141,12x28,True
+14,17,118,118,0,P,Exact: published premise and checked construction,False,seed,COLLINS2016_TABLE4,,True
+14,18,124,124,0,P,Exact: published premise and checked construction,False,seed,COLLINS2016_TABLE4,,True
+14,19,128,128,0,V,Exact: R5 upper proof and fresh literal construction,False,local_packing_56_and_no_eight_endpoint_proof,EXACT120_20261118; COLLINS2016_TABLE4; R3_NINE_COLUMN_OBSTRUCTION; R4_EIGHT_COLUMN_EXCLUSION; R5_TEN_POINT_PACKING_56,,False
+14,20,131,134,3,O,Open project interval; R2 verified bound improvement,False,submatrix_averaging,R2_EXACT13x20; EXACT120_20261118; COLLINS_2016_UNIQUE_12x17_103,13x20,True
+14,21,136,140,4,O,Open project interval; R2 verified bound improvement,False,submatrix_averaging,R2_EXACT13x20; EXACT120_20261118; COLLINS_2016_UNIQUE_12x17_103,14x20,True
+14,22,142,146,4,O,Open project interval; R2 verified bound improvement,False,submatrix_averaging,R2_EXACT13x20; EXACT120_20261118; COLLINS_2016_UNIQUE_12x17_103,14x21,False
+14,23,146,152,6,O,Open project interval; R2 verified bound improvement,False,submatrix_averaging,R2_EXACT13x20; EXACT120_20261118; COLLINS_2016_UNIQUE_12x17_103,14x22,True
+14,24,152,158,6,O,Open project interval; R2 verified bound improvement,False,submatrix_averaging,R2_EXACT13x20; EXACT120_20261118; COLLINS_2016_UNIQUE_12x17_103,14x23,True
+14,25,156,163,7,O,Open interval: R7 improved upper proof,False,row_deletion,DFIELD_EIGHT_VALUES; NINE24_LINK_CERTIFICATE; NINE25_ANCHOR_CERTIFICATE; R7_TEN25_UPPER119,13x25,True
+14,26,159,169,10,O,Open project interval,False,triple_count,,,True
+14,27,164,173,9,C,Open interval: R15 certified upper-bound propagation,False,row_averaging,R15_ELEVEN27_EXACT137,13x27,True
+14,28,169,177,8,C,Open interval: R16 certified upper-bound propagation,False,row_averaging,R16_ELEVEN28_EXACT141,13x28,True
+15,17,126,126,0,P,Exact: published upper premise and R5 checked construction,False,seed,COLLINS2016_TABLE4,,False
+15,18,132,132,0,P,Exact: published upper premise and R5 checked construction,False,seed,COLLINS2016_TABLE4,,False
+15,19,136,137,1,O,Open project interval; R5 upper-bound improvement,False,submatrix_averaging,COLLINS2016_TABLE4; EXACT120_20261118; R3_NINE_COLUMN_OBSTRUCTION; R4_EIGHT_COLUMN_EXCLUSION; R5_FOURTEEN_ROW_LOCAL_TEN_THEOREM; R5_TEN_POINT_PACKING_56,14x19,False
+15,20,139,143,4,O,Open project interval; R2 verified bound improvement,False,submatrix_averaging,R2_EXACT13x20; EXACT120_20261118; COLLINS_2016_UNIQUE_12x17_103,14x20,False
+16,17,132,132,0,C,Exact: internal proof chain,False,seed,LARGE_CHAIN,,True
+16,18,137,137,0,C,Exact: restored original proof and freshly rechecked literal construction,False,seed,COLLINS2016_TABLE4; LARGE_CHAIN; R6_RESTORED_ORIGINAL_16X18_UPPER137,,True
+16,19,142,144,2,O,Open project interval; R6 upper-bound improvement,False,column_deletion,COLLINS2016_TABLE4; LARGE_CHAIN; R6_RESTORED_ORIGINAL_16X18_UPPER137,16x18,False
+17,17,138,138,0,C,Exact: internal proof chain,False,seed,LARGE_CHAIN,,True
+17,18,143,143,0,C,Exact: internal proof chain,False,seed,LARGE_CHAIN,,True
+17,19,150,150,0,C,Exact: internal proof chain,False,column_deletion,LARGE_CHAIN,17x18,True
+17,20,154,157,3,O,Open project interval,False,column_deletion,LARGE_CHAIN,17x19,False
+18,18,150,150,0,C,Exact: internal proof chain,False,seed,LARGE_CHAIN,,True
+18,19,156,158,2,O,Open project interval,False,row_deletion,LARGE_CHAIN,17x19,False
+18,20,162,166,4,O,Open project interval,False,row_deletion,LARGE_CHAIN,17x20,False
+19,19,164,166,2,O,Open project interval,False,row_deletion,LARGE_CHAIN,18x19,False
+19,20,170,174,4,O,Open project interval,False,column_deletion,LARGE_CHAIN,19x19,False
+20,20,177,183,6,O,Open project interval,False,row_deletion,LARGE_CHAIN,19x20,False
